@@ -1,0 +1,14 @@
+HADOOP AND BIG DATA
+
+Hadoop is an open source framework used for storing and processing big data.
+Hadoop processes large datasets across multiple computers.
+MapReduce is a programming model used by Hadoop to process data.
+The MapReduce model has three stages: Mapper, Shuffle and Sort, and Reducer.
+
+INVERTED INDEX
+
+An inverted index maps each word to the documents that contain that word.
+A search engine uses an inverted index to find documents quickly.
+Python can be used to build a simple inverted index.
+The mapper emits each word with its document name.
+The reducer creates a list of documents for every unique word.
